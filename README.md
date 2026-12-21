@@ -17,7 +17,7 @@ Semua fase mengirim 30 request valid. Alert memakai 20 request valid terakhir; P
 | Errors | 0% | 100% | 28.869 | FIRING — error rate |
 | Recovered | 100% | 0% | 25.518 | OK |
 
-Setelah pemulihan: 120 request valid kumulatif, 30 error kumulatif, dan window terbaru 20/20 sukses. Laporan rinci dan bukti JSON yang dipilih ada di [`Laporan_Drill.md`](Laporan_Drill.md) dan [`evidence/`](evidence/).
+Setelah pemulihan: 120 request valid kumulatif, 30 error kumulatif, dan window terbaru 20/20 sukses. Laporan siap dikumpulkan tersedia dalam [Word](Laporan_Drill_Minggu_12.docx) dan [Markdown](Laporan_Drill.md); bukti JSON terpilih ada di [`evidence/`](evidence/).
 
 ## Menjalankan
 
