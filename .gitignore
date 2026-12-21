@@ -1,0 +1,12 @@
+.runtime/
+.secrets/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Course-provided references are not part of this individual submission.
+Materi_SDI_Minggu_12_Observability.md
+Panduan_Praktikum_SDI_Minggu_12.md
+Template_Laporan_Drill.md
+Contoh_Hasil_Uji_Minggu_12.json

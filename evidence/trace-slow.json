@@ -1,0 +1,53 @@
+{
+  "trace_id": "e7dabe8bb28200474c4235b87c692fb9",
+  "spans": [
+    {
+      "timestamp": "2026-12-21T12:07:14.446878+00:00",
+      "service": "api",
+      "trace_id": "e7dabe8bb28200474c4235b87c692fb9",
+      "span_id": "449e78e9e3ed5720",
+      "parent_span_id": "10b8395974560d18",
+      "name": "api.call_fee",
+      "kind": "client",
+      "start_unix_ns": 1797854834078920200,
+      "duration_ms": 369.729,
+      "status": "OK"
+    },
+    {
+      "timestamp": "2026-12-21T12:07:14.446878+00:00",
+      "service": "api",
+      "trace_id": "e7dabe8bb28200474c4235b87c692fb9",
+      "span_id": "10b8395974560d18",
+      "parent_span_id": null,
+      "name": "api.request",
+      "kind": "server",
+      "start_unix_ns": 1797854834078920200,
+      "duration_ms": 370.349,
+      "status": "OK"
+    },
+    {
+      "timestamp": "2026-12-21T12:07:14.446098+00:00",
+      "service": "fee",
+      "trace_id": "e7dabe8bb28200474c4235b87c692fb9",
+      "span_id": "21bf52117623a0af",
+      "parent_span_id": "7b84b127da41cd1c",
+      "name": "fee.lookup_simulated",
+      "kind": "internal",
+      "start_unix_ns": 1797854834095038800,
+      "duration_ms": 350.44,
+      "status": "OK"
+    },
+    {
+      "timestamp": "2026-12-21T12:07:14.446878+00:00",
+      "service": "fee",
+      "trace_id": "e7dabe8bb28200474c4235b87c692fb9",
+      "span_id": "7b84b127da41cd1c",
+      "parent_span_id": "449e78e9e3ed5720",
+      "name": "fee.request",
+      "kind": "server",
+      "start_unix_ns": 1797854834095038800,
+      "duration_ms": 351.417,
+      "status": "OK"
+    }
+  ]
+}

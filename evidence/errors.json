@@ -1,0 +1,181 @@
+{
+  "label": "errors",
+  "mode": "error",
+  "requests_sent": 30,
+  "api_health": {
+    "status": "up",
+    "service": "api"
+  },
+  "metrics": {
+    "valid_total": 90,
+    "errors_total": 30,
+    "invalid_total": 0,
+    "window_type": "last valid completed requests",
+    "window_size": 20,
+    "window_n": 20,
+    "success_pct": 0.0,
+    "error_pct": 100.0,
+    "p95_ms": 28.869,
+    "min_samples": 20,
+    "stale_after_seconds": 60,
+    "error_threshold_pct": 5.0,
+    "latency_threshold_ms": 250,
+    "alert": "FIRING",
+    "reasons": [
+      "error rate above threshold"
+    ],
+    "latest_trace_id": "7f7eb9c725e5507e7f1ecf8bb2083506"
+  },
+  "samples": [
+    {
+      "status": 503,
+      "trace_id": "54f7097876a8f1c97699759a88f68897",
+      "client_ms": 24.997
+    },
+    {
+      "status": 503,
+      "trace_id": "aa2c7502df47b5243c0f6cd94c65612a",
+      "client_ms": 38.452
+    },
+    {
+      "status": 503,
+      "trace_id": "a60412136841d5af552f4c24f3fee73d",
+      "client_ms": 29.808
+    },
+    {
+      "status": 503,
+      "trace_id": "1683be25a92d95cac158f88c3da1b4c7",
+      "client_ms": 50.301
+    },
+    {
+      "status": 503,
+      "trace_id": "a0dd04954aca64f76ee61bce5bafd7c4",
+      "client_ms": 39.864
+    },
+    {
+      "status": 503,
+      "trace_id": "fba01d055ebcac559576632d8f6ea988",
+      "client_ms": 21.134
+    },
+    {
+      "status": 503,
+      "trace_id": "e4a2b87941567ac85dc8f6fc80de3a58",
+      "client_ms": 11.668
+    },
+    {
+      "status": 503,
+      "trace_id": "847237cd72068911afb98439f5f7eda8",
+      "client_ms": 15.439
+    },
+    {
+      "status": 503,
+      "trace_id": "f747512c4e2f1e5b4d9adacdb187c520",
+      "client_ms": 13.731
+    },
+    {
+      "status": 503,
+      "trace_id": "f01cf8267821e3f159024101f5ac6d18",
+      "client_ms": 13.804
+    },
+    {
+      "status": 503,
+      "trace_id": "cb0bb4fdcdde0ed3610acf43516497c3",
+      "client_ms": 12.474
+    },
+    {
+      "status": 503,
+      "trace_id": "7c2c53e383a25261bb11d5a2a808e879",
+      "client_ms": 8.177
+    },
+    {
+      "status": 503,
+      "trace_id": "9700e9ed8cc12d09bbd5e49497a0a90c",
+      "client_ms": 18.615
+    },
+    {
+      "status": 503,
+      "trace_id": "cab2c77394a42dc77106bfc84ca3c3f8",
+      "client_ms": 10.823
+    },
+    {
+      "status": 503,
+      "trace_id": "72cbb7bd4de5808ed38d76aa4f15b401",
+      "client_ms": 10.982
+    },
+    {
+      "status": 503,
+      "trace_id": "c59cc5bc423719e0cb6a152a0e76526e",
+      "client_ms": 9.993
+    },
+    {
+      "status": 503,
+      "trace_id": "76c51070ff96bcca541f8564849e3dc4",
+      "client_ms": 13.001
+    },
+    {
+      "status": 503,
+      "trace_id": "14ad43153d95c53fcb9b555fe40f442f",
+      "client_ms": 12.034
+    },
+    {
+      "status": 503,
+      "trace_id": "7c1337c9d01f66ab8e5acf19b4f2030b",
+      "client_ms": 8.215
+    },
+    {
+      "status": 503,
+      "trace_id": "199841b9bcaac8e036d8d15f604124b7",
+      "client_ms": 31.788
+    },
+    {
+      "status": 503,
+      "trace_id": "6bbbf3f5e5ce19931b343a6b25a6846d",
+      "client_ms": 31.295
+    },
+    {
+      "status": 503,
+      "trace_id": "05a7aef931872b66fdf56d385097c945",
+      "client_ms": 6.587
+    },
+    {
+      "status": 503,
+      "trace_id": "2b9a444219aec9298241b41ac2570c83",
+      "client_ms": 10.454
+    },
+    {
+      "status": 503,
+      "trace_id": "b3940a22b901cb0f9a4a66e771266972",
+      "client_ms": 15.765
+    },
+    {
+      "status": 503,
+      "trace_id": "6d380773a892233d5041cf8fbcbc5131",
+      "client_ms": 6.346
+    },
+    {
+      "status": 503,
+      "trace_id": "d62be578986184caf4fe6ce12f32cb6d",
+      "client_ms": 9.867
+    },
+    {
+      "status": 503,
+      "trace_id": "f8f327d12538f74c43dabd0da1457819",
+      "client_ms": 16.255
+    },
+    {
+      "status": 503,
+      "trace_id": "58d6e245debbe7ccdb521cf7739c0818",
+      "client_ms": 37.094
+    },
+    {
+      "status": 503,
+      "trace_id": "864d79daf380644c17a4ee02d669626a",
+      "client_ms": 34.673
+    },
+    {
+      "status": 503,
+      "trace_id": "7f7eb9c725e5507e7f1ecf8bb2083506",
+      "client_ms": 55.254
+    }
+  ]
+}

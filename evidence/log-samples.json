@@ -1,0 +1,86 @@
+{
+  "selected_traces": {
+    "slow": {
+      "api": [
+        {
+          "timestamp": "2026-12-21T12:07:14.446878+00:00",
+          "service": "api",
+          "level": "INFO",
+          "route": "/biaya",
+          "status": 200,
+          "duration_ms": 370.349,
+          "trace_id": "e7dabe8bb28200474c4235b87c692fb9",
+          "span_id": "10b8395974560d18"
+        }
+      ],
+      "fee": [
+        {
+          "timestamp": "2026-12-21T12:07:14.446878+00:00",
+          "service": "fee",
+          "level": "INFO",
+          "route": "/quote",
+          "status": 200,
+          "duration_ms": 351.417,
+          "trace_id": "e7dabe8bb28200474c4235b87c692fb9",
+          "span_id": "7b84b127da41cd1c"
+        }
+      ]
+    },
+    "errors": {
+      "api": [
+        {
+          "timestamp": "2026-12-21T12:07:26.204360+00:00",
+          "service": "api",
+          "level": "ERROR",
+          "route": "/biaya",
+          "status": 503,
+          "duration_ms": 19.706,
+          "trace_id": "54f7097876a8f1c97699759a88f68897",
+          "span_id": "71a967aaea73c9fc"
+        }
+      ],
+      "fee": [
+        {
+          "timestamp": "2026-12-21T12:07:26.195497+00:00",
+          "service": "fee",
+          "level": "ERROR",
+          "route": "/quote",
+          "status": 503,
+          "duration_ms": 0.743,
+          "trace_id": "54f7097876a8f1c97699759a88f68897",
+          "span_id": "c28e7ec3016f7692"
+        }
+      ]
+    }
+  },
+  "mode_changes": [
+    {
+      "timestamp": "2026-12-21T12:07:12.727593+00:00",
+      "service": "fee",
+      "level": "INFO",
+      "event": "mode_changed",
+      "mode": "normal"
+    },
+    {
+      "timestamp": "2026-12-21T12:07:14.062680+00:00",
+      "service": "fee",
+      "level": "INFO",
+      "event": "mode_changed",
+      "mode": "slow"
+    },
+    {
+      "timestamp": "2026-12-21T12:07:26.179977+00:00",
+      "service": "fee",
+      "level": "INFO",
+      "event": "mode_changed",
+      "mode": "error"
+    },
+    {
+      "timestamp": "2026-12-21T12:07:27.466417+00:00",
+      "service": "fee",
+      "level": "INFO",
+      "event": "mode_changed",
+      "mode": "normal"
+    }
+  ]
+}
