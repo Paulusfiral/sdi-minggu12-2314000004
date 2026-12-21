@@ -3,6 +3,7 @@
 **Nama:** Paulus Firal Ohoiwutun  
 **NIM:** 2314000004  
 **Repositori:** https://github.com/Paulusfiral/sdi-minggu12-2314000004  
+**Commit sumber:** `0f687785bf46fee7040dbf1dd9922ae64519eb98`  
 **Runtime:** Python 3.12.10 · Windows · 21 Desember 2026 (WIB)  
 **Port:** API `127.0.0.1:8084`; fee `127.0.0.1:8085`  
 **Validasi:** `python -m unittest -v test_observability` — 13 test lulus.
